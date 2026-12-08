@@ -1,2 +1,2 @@
-# opencv
+# BIL-205
 homework
